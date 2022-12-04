@@ -166,6 +166,10 @@ A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendsze
 
 <br/>
 
+### Integrációs tesztelése
+
+Az elkészített alkalmazás integrációs tesztelését manuális módon, az alkalmazás fejlesztése közben folyamatosan végeztük. Az egyes tesztekhez a rendszertervben fogalmazott követelményeket vettük alapnak.
+
 ### Parser wrapper
 
 A szerver kódjának elérésére wrapper osztályokat készítettünk, a szerver oldali kódban található függvényeket a kliensoldalon a [DllImport(dllPath)] attribútummal hivatkozzuk meg.
