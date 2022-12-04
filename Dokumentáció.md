@@ -24,3 +24,9 @@ Az email-jelszó típusú regisztrációt követően, az alkalmazás használat�
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/2_RegistrationBeforeMFA.png|Registration Image]]
 
+A felhasználó az utasítást követve, az email címére kattintva elérheti a saját felhasználói profilját, majd ezen belül beállíthatja a telefonos generált token alapú bejelentkezést.
+Ugyanitt, a felhasználói profil oldalon lehetőség van az email cím megváltoztatására, telefonszám megadására, jelszó megváltoztatására és a személyes adatok letöltésére vagy végleges törlésére a rendszerből.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/3_AddMFA.png|Add MFA]]
+
+
