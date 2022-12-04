@@ -93,4 +93,10 @@ A törlési művelethez egy biztonsági megerősítő kérdést is megjelenítü
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/12_DeleteWindow.png|delete caff window image]]
 
+### Felhasználói adatok megtekintése
+
+Az adminisztrátorok elérik az összes felhasználónak a következő adatait: email címe, telefonszáma és azt, hogy adminisztrátorok-e vagy egyszerű felhasználók. Az egyes felhasználóknak módosítani tudják a telefonszámát és azt, hogy adminisztrátori joggal rendelkezzen vagy sem. Az oldalon végzett módosításokat, bármelyik felhasználó sorában a SAVE gomb kattintásával mentheti le egységesen az adminisztrátor.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/13_UserData.png|user data page image]]
+
 
