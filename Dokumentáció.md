@@ -139,6 +139,10 @@ A jelzett problémák folyamatos javításának követése:
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/17_SonarFixes.png|sonar fixes timeline image]]
 
 
+## Szerver oldali kód
+### Dinamikus tesztelése
+
+A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendszer segítségével. A tesztelés eredménye azt mutatta, hogy nincs memory leak a szerver oldali megvalósításunkban.
 
 
 
