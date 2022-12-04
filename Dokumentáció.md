@@ -29,4 +29,11 @@ Ugyanitt, a felhasználói profil oldalon lehetőség van az email cím megvált
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/3_AddMFA.png|Add MFA]]
 
+## Bejelentkezés
+
+A már beregisztrált felhasználó a bejelentkezés oldalon tud belépni az alkalmazásba. Bejelentkezéskor meg kell adja az email címét és a jelszavát, amiket eredetileg a regisztrációkor adott meg. A bejelentkezés csak létező felhasználó email-el és a hozzá tartozó jelszó megadásával lehetséges. 
+Belépéskor a felhasználónak lehetősége van bejelölni, hogy a rendszer jegyezze meg a belépési adatait és a következő alkalommal már ne kelljen beírni ezeket. Természetesen az alkalmazásból mindig van lehetőség kilépni. Kilépés után a belépési adatok megadása újra kötelező lesz.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/4_Login.png|Login]]
+
 
