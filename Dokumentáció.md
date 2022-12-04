@@ -13,6 +13,9 @@ A szerver oldali komponensünket egy .dll fájl formátumba adjuk ki és ezt a .
 A feladaton végzett munkát egyenletesen osztottuk fel, sok közös megbeszélést tartottunk és a pair programming technikát alkalmaztuk a hibamentesebb kód írása érdekében.
 
 
+
+
+
 ## A felhasználói felület kinézete
 ### Új felhasználó regisztrációja
 Az egyszerű felhasználói jogosultsággal rendelkező felhasználók a regisztrációs oldalon tudnak bejelentkezni a rendszerbe, egy email címet és egy jelszót megadva. A sikeres regisztrációhoz mindkét mező kitöltése kötelező. Ezen felül, a felhasználó biztonsága érdekében, a megadott jelszót meg is kell ismételni és a két jelszó teljes megegyezése esetén lesz csak sikeres a regisztráció. Így csökkentjük a valószínűségét annak, hogy a beregisztrált felhasználónk elírta a jelszavát és regisztráció után nem tudna belépni.
