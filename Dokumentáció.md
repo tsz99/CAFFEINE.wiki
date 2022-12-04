@@ -20,3 +20,7 @@ A felhasználók jelszavát biztonságosan, hash kódolva tároljuk az adatbázi
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/1_Registration.png|Registration Image]]
 
+Az email-jelszó típusú regisztrációt követően, az alkalmazás használatához szükséges az MFA (Multi-factor Authentication) beállítása is. Amennyiben a felhasználó már megtette az első regisztrációs lépést, de a második lépést még nem, a következő utasítás jelenik meg számára:
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/2_RegistrationBeforeMFA.png|Registration Image]]
+
