@@ -29,7 +29,7 @@ Ugyanitt, a felhasználói profil oldalon lehetőség van az email cím megvált
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/3_AddMFA.png|Add MFA]]
 
-## Bejelentkezés
+### Bejelentkezés
 
 A már beregisztrált felhasználó a bejelentkezés oldalon tud belépni az alkalmazásba. Bejelentkezéskor meg kell adja az email címét és a jelszavát, amiket eredetileg a regisztrációkor adott meg. A bejelentkezés csak létező felhasználó email-el és a hozzá tartozó jelszó megadásával lehetséges. 
 Belépéskor a felhasználónak lehetősége van bejelölni, hogy a rendszer jegyezze meg a belépési adatait és a következő alkalommal már ne kelljen beírni ezeket. Természetesen az alkalmazásból mindig van lehetőség kilépni. Kilépés után a belépési adatok megadása újra kötelező lesz.
@@ -61,7 +61,7 @@ Az egyes CAFF fájlokhoz megjegyzés fűzhető, az egyes elem ADD COMMENT gombj�
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/7_AddComment.png|Add comment window image]]
 
-
+Egy CAFF elem <em>Download</em> gombjára kattintva letölthető a fájl. A fájl bekerül a felhasználó Letöltések mappájába. 
 
 
 
