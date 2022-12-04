@@ -63,6 +63,6 @@ Az egyes CAFF fájlokhoz megjegyzés fűzhető, az egyes elem ADD COMMENT gombj�
 
 Egy CAFF elem <em>Download</em> gombjára kattintva letölthető a fájl. A fájl bekerül a felhasználó Letöltések mappájába. 
 
-
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/8_CaffButtons.png|caff buttons image]]
 
 
