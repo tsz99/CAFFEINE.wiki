@@ -153,6 +153,19 @@ A kliensoldali függvény áthív a megfelelő szerver oldali függvényre:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/19_DllMethod.png|dll method image]]
 
+## Logolás
+
+A <em>Controller</em> osztályunk felel a felhasználók által végzett interakciók lereagálásáért és ezek alapján a háttérműveletek (adatbázis műveletek és a parser) meghívásáért. A <em>Controller</em> minden függvényében, egy Logger példány segítségével futás idejű információkat, üzeneteket írunk ki a fejlesztők számára. A logolási folyamat elősegíti a hibák eredetének könnyebb felderítését és így a program futásának esetleges elakadási helyei könnyebben azonosíthatók. Ugyanakkor a helyes futás bizonyítéka is.
+
+Logger példány a Program.cs osztályban:
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/20_Logger.png|logger object image]]
+
+
+
+
+
+
 
 
 
