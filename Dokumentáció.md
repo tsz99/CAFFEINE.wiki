@@ -99,4 +99,14 @@ Az adminisztrátorok elérik az összes felhasználónak a következő adatait: 
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/13_UserData.png|user data page image]]
 
+A csak adminisztrátoroknak szánt műveletek megjelenítését és elvégezhetőségét a következő feltétellel ellenőrizzük:
+
+`@if ((AuthorizationService.AuthorizeAsync(User, "Admin")).Result.Succeeded)`
+
+A feltételt követő tartalom csak akkor kerül megjelenítésre, ha a feltétel igaz és a feltételeket követő függvények csak akkor futnak le, ha a feltétel szintén igaz.
+
+A rendszer a kezdetleges állapotában egy adminisztrátort tartalmaz. Ő a továbbiakban be tud lépni a rendszerbe és az egyes beregisztrált egyszerű felhasználók közül akárhányat szintén adminisztrátorrá tud tenni. Az adminisztrátori jog visszavonható. Az adminisztrátori jog visszavonásával újra egyszerű felhasználó lesz az illető.
+
+
+
 
