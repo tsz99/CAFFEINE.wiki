@@ -91,5 +91,6 @@ csak az adminisztrátori jogosultsággal rendelkező felhasználók végezhetik.
 
 A törlési művelethez egy biztonsági megerősítő kérdést is megjelenítünk az adminisztrátornak. Így véletlen kattintással nem törlődnek olyan CAFF fájlok, amiket nem szántak tudatosan törlésre. A törlést megerősítő ablakban a törlés engedélyezhető, ekkor végbemegy a tényleges törlés. A törlés megállítható, a <em>Cancel</em> gombra kattintva vagy az ablak bezárásával.
 
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/12_DeleteWindow.png|delete caff window image]]
 
 
