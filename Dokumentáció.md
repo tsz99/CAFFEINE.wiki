@@ -127,6 +127,14 @@ A kód alapján generált CIFF tábla:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
 
+## Statikus kódelemzés
+
+A Sonar platform segítségével bugok-at és code smell-eket kerestünk és fedeztünk fel a kódunkban, amelyeket hamar javítani is tudtunk. A Sonar-al való statikus kódelemzés eredménye a legtöbb hiba és warning javítása után: 
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/16_SonarReview.png|soanr review image]]
+
+
+
 
 
 
