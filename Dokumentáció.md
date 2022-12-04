@@ -19,17 +19,18 @@ Az egyszerű felhasználói jogosultsággal rendelkező felhasználók a regiszt
 A felhasználók jelszavát biztonságosan, hash kódolva tároljuk az adatbázisban, így az adatbázis adminisztrátora sem férhet hozzá az egyes felhasználók jelszavaihoz. Bejelentkezéskor az elmentett és a beírt jelszavak hash értéke lesz összehasonlítva, ezek egyezése a jelszavak egyezését is jelenti.
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/1_Registration.png|Registration Image]]
-*Regsitration Page*
+
 
 Az email-jelszó típusú regisztrációt követően, az alkalmazás használatához szükséges az MFA (Multi-factor Authentication) beállítása is. Amennyiben a felhasználó már megtette az első regisztrációs lépést, de a második lépést még nem, a következő utasítás jelenik meg számára:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/2_RegistrationBeforeMFA.png|Registration Image]]
-*MFA Authentication Required*
+
 
 A felhasználó az utasítást követve, az email címére kattintva elérheti a saját felhasználói profilját, majd ezen belül beállíthatja a telefonos generált token alapú bejelentkezést.
 Ugyanitt, a felhasználói profil oldalon lehetőség van az email cím megváltoztatására, telefonszám megadására, jelszó megváltoztatására és a személyes adatok letöltésére vagy végleges törlésére a rendszerből.
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/3_AddMFA.png|Add MFA]]
+
 
 ### Bejelentkezés
 
@@ -38,9 +39,11 @@ Belépéskor a felhasználónak lehetősége van bejelölni, hogy a rendszer jeg
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/4_Login.png|Login]]
 
+
 Belépés előtt az alkalmazás tartalma nem elérhető. Ez az üzenet fogadja a felhasználót, ha bejelentkezés vagy még regisztráció előtt a Home menüre kattint. 
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/5_NoContentBeforeLogin.png|No Content Shown Before Login Image]]
+
 
 Az üzenetben megjelölt linkekre kattintva, vagy a navigációs sávban látható Login és Register opciókra kattintva elnavigálhatunk a bejelentkezési, illetve a regisztrációs oldalra.
 
@@ -53,19 +56,23 @@ Mivel a kétfaktoros autentikációt is kötelezővé tettük, a tartalmakat meg
 
 `@if ((AuthorizationService.AuthorizeAsync(User,"TwoFactorEnabled")).Result.Succeeded)`
 
+
 ### Home oldal
 
 Sikeres bejelentkezést követően a főoldal lesz látható. Ezen az oldalon látható a CAFF elemek böngészője. Az egyes CAFF elemeknek megtekinthető a tartalma, a létrehozója és a létrehozási dátuma és ideje. A böngészőben egyértelműen keresni is lehet, cím és létrehozó személy neve (email címe) alapján. A keresés eredményében csak azok a CAFF fájlok kerülnek felsorolásra, amelyek címének vagy/és létrehozójának értéke megegyezik a keresési paraméterekkel. A kereső mezőbe beírt érték alapján case insensitive keresés indul. Üres keresési mezők melletti keresés eredménye mindig az összes CAFF fájl lesz.
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/6_Home.png|Home page image]]
 
+
 Az egyes CAFF fájlokhoz megjegyzés fűzhető, az egyes elem ADD COMMENT gombjára kattintva. Egy felugró ablakban adható meg a megjegyzés szövege és az újabb <em>Add Comment</em> szövegű gombbal ténylegesen hozzá is lesz mentve. A <em>Cancel</em> gomb hatására, mellékhatások nélkül bezárul az ablak. Az ablak jobb felső sarkában található X gomb a <em>Cancel</em> gombhoz hasonlóan módosítások nélkül bezárja a felugró ablakot.
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/7_AddComment.png|Add comment window image]]
 
+
 Egy CAFF elem <em>Download</em> gombjára kattintva letölthető a fájl. A fájl bekerül a felhasználó Letöltések mappájába. 
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/8_CaffButtons.png|caff buttons image]]
+
 
 Az egy CAFF elemhez tartozó gombok sötétszürke hátteret kapnak, ha a felhasználó feléjük viszi az egeret, jobb UX céljából.
 
@@ -75,6 +82,7 @@ Az egy CAFF elemhez tartozó gombok sötétszürke hátteret kapnak, ha a felhas
 Szintén a főoldalon lehetőség van új CAFF elem hozzáadásához. A fájl feltöltésére alkalmas felugró ablak megnyitása az <em>Upload new CAff</em> feliratú gombbal lehetséges. Az ablakban kiválasztható a feltöltendő CAFF fájl (a <em>Choose File</em> gombra kattintva). A felhasználó a saját File Explorer-jében keresheti meg a feltölteni kívánt fájlt. A feltöltést az <em>Upload</em> gombbal lehet véglegesíteni. 
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/9_UploadWindow.png|upload window image]]
+
 
 Nem megfelelő kiterjesztésű fájl kiválasztása esetén vagy más hiba előfordulásakor, a felhasználónak jelezzük a feltöltés sikertelenséget
 
@@ -87,6 +95,7 @@ Az egyszerű felhasználóhoz képest az adminisztrátori joggal rendelkező fel
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/11_HomeAsAdmin.png|Home page from admin view image]]
 
+
 ###CAFF törlése
 
 csak az adminisztrátori jogosultsággal rendelkező felhasználók végezhetik. A nem adminisztrátori joggal rendelkező felhasználóknak meg sem jelenik a felületen a törlésre használható gomb.
@@ -95,11 +104,13 @@ A törlési művelethez egy biztonsági megerősítő kérdést is megjelenítü
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/12_DeleteWindow.png|delete caff window image]]
 
+
 ### Felhasználói adatok megtekintése
 
 Az adminisztrátorok elérik az összes felhasználónak a következő adatait: email címe, telefonszáma és azt, hogy adminisztrátorok-e vagy egyszerű felhasználók. Az egyes felhasználóknak módosítani tudják a telefonszámát és azt, hogy adminisztrátori joggal rendelkezzen vagy sem. Az oldalon végzett módosításokat, bármelyik felhasználó sorában a SAVE gomb kattintásával mentheti le egységesen az adminisztrátor.
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/13_UserData.png|user data page image]]
+
 
 A csak adminisztrátoroknak szánt műveletek megjelenítését és elvégezhetőségét a következő feltétellel ellenőrizzük:
 
@@ -108,6 +119,7 @@ A csak adminisztrátoroknak szánt műveletek megjelenítését és elvégezhet�
 A feltételt követő tartalom csak akkor kerül megjelenítésre, ha a feltétel igaz és a feltételeket követő függvények csak akkor futnak le, ha a feltétel szintén igaz.
 
 A rendszer a kezdetleges állapotában egy adminisztrátort tartalmaz. Ő a továbbiakban be tud lépni a rendszerbe és az egyes beregisztrált egyszerű felhasználók közül akárhányat szintén adminisztrátorrá tud tenni. Az adminisztrátori jog visszavonható. Az adminisztrátori jog visszavonásával újra egyszerű felhasználó lesz az illető.
+
 
 ## Architektúra
 
@@ -129,6 +141,7 @@ A kód alapján generált CIFF tábla:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
 
+
 ## Statikus kódelemzés
 
 A Sonar platform segítségével bugok-at és code smell-eket kerestünk és fedeztünk fel a kódunkban, amelyeket hamar javítani is tudtunk. A Sonar-al való statikus kódelemzés eredménye a legtöbb hiba és warning javítása után: 
@@ -146,6 +159,7 @@ A jelzett problémák folyamatos javításának követése:
 
 A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendszer segítségével. A tesztelés eredménye azt mutatta, hogy nincs memory leak a szerver oldali megvalósításunkban.
 
+
 ## Parser wrapper
 
 A szerver kódjának elérésére wrapper osztályokat készítettünk, a szerver oldali kódban található függvényeket a kliensoldalon a [DllImport(dllPath)] attribútummal hivatkozzuk meg.
@@ -155,6 +169,7 @@ A kliensoldali függvény áthív a megfelelő szerver oldali függvényre:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/19_DllMethod.png|dll method image]]
 
+
 ## Logolás
 
 A <em>Controller</em> osztályunk felel a felhasználók által végzett interakciók lereagálásáért és ezek alapján a háttérműveletek (adatbázis műveletek és a parser) meghívásáért. A <em>Controller</em> minden függvényében, egy Logger példány segítségével futás idejű információkat, üzeneteket írunk ki a fejlesztők számára. A logolási folyamat elősegíti a hibák eredetének könnyebb felderítését és így a program futásának esetleges elakadási helyei könnyebben azonosíthatók. Ugyanakkor a helyes futás bizonyítéka is.
@@ -162,6 +177,7 @@ A <em>Controller</em> osztályunk felel a felhasználók által végzett interak
 Logger példány a Program.cs osztályban:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/20_Logger.png|logger object image]]
+
 
 ## Befejezés
 
