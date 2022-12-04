@@ -79,6 +79,13 @@ Nem megfelelő kiterjesztésű fájl kiválasztása esetén vagy más hiba előf
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/10_ErrorAtUpload.png|upload window image]]
 
 
+Sikeres mentés (feltöltés) esetén bezárul a feltöltési ablak.
+
+Az egyszerű felhasználóhoz képest az adminisztrátori joggal rendelkező felhasználók két újabb műveletre jogosulta. Az első, a felhasználók adatainak megtekintése és módosítása, egy külön oldalon található, amely a navigációs sávban megjelenő újabb linkkel érhető el. A második, az egyes CAFF elemek törlése.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/11_HomeAsAdmin.png|Home page from admin view image]]
+
+
 
 
 
