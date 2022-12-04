@@ -161,6 +161,11 @@ A jelzett problémák folyamatos javításának követése:
 A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendszer segítségével. A tesztelés eredménye azt mutatta, hogy nincs memory leak a szerver oldali megvalósításunkban.
 <br/>
 
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/valgrind1.png]]
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/valgrind2.png]]
+
+<br/>
+
 ### Parser wrapper
 
 A szerver kódjának elérésére wrapper osztályokat készítettünk, a szerver oldali kódban található függvényeket a kliensoldalon a [DllImport(dllPath)] attribútummal hivatkozzuk meg.
