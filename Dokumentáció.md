@@ -57,7 +57,9 @@ Sikeres bejelentkezést követően a főoldal lesz látható. Ezen az oldalon l�
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/6_Home.png|Home page image]]
 
+Az egyes CAFF fájlokhoz megjegyzés fűzhető, az egyes elem ADD COMMENT gombjára kattintva. Egy felugró ablakban adható meg a megjegyzés szövege és az újabb <em>Add Comment</em> szövegű gombbal ténylegesen hozzá is lesz mentve. A <em>Cancel</em> gomb hatására, mellékhatások nélkül bezárul az ablak. Az ablak jobb felső sarkában található X gomb a <em>Cancel</em> gombhoz hasonlóan módosítások nélkül bezárja a felugró ablakot.
 
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/7_AddComment.png|Add comment window image]]
 
 
 
