@@ -125,7 +125,7 @@ Példa, a CIFF entitást leíró modell osztályra:
 
 A kód alapján generált CIFF tábla:
 
-[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
 
 
 
