@@ -18,8 +18,8 @@ Az egyszerű felhasználói jogosultsággal rendelkező felhasználók a regiszt
 
 A felhasználók jelszavát biztonságosan, hash kódolva tároljuk az adatbázisban, így az adatbázis adminisztrátora sem férhet hozzá az egyes felhasználók jelszavaihoz. Bejelentkezéskor az elmentett és a beírt jelszavak hash értéke lesz összehasonlítva, ezek egyezése a jelszavak egyezését is jelenti.
 
-       [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/1_Registration.png|Registration Image]]
-                                              *Regsitration Page*
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/1_Registration.png|Registration Image]]
+*Regsitration Page*
 
 Az email-jelszó típusú regisztrációt követően, az alkalmazás használatához szükséges az MFA (Multi-factor Authentication) beállítása is. Amennyiben a felhasználó már megtette az első regisztrációs lépést, de a második lépést még nem, a következő utasítás jelenik meg számára:
 
