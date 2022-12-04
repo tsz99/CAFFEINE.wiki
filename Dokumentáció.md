@@ -161,6 +161,13 @@ Logger példány a Program.cs osztályban:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/20_Logger.png|logger object image]]
 
+## Befejezés
+
+A projekt megvalósítása során a komplexitásból adódóan számos technológiával és több fejlesztői eszközzel dolgozhattunk. A projekt megvalósítása mellett, megtapasztaltunk és integráltunk több olyan módszertant és technikát, amelyek az alkalmazás biztonságát növelik. A cél nem csak egy működő szoftver készítése volt, hanem az is, hogy biztonságos legyen. A dokumentációban leírtak alapján mondhatjuk, hogy több lépésben is elértük a célunkat. 
+
+A csapatmunkát jól megszerveztük, a feladatokat nagyjából egységesen felosztottuk. Mindenki sikeresen elvégezte a neki kiadott részfeladatokat, ezért a munka elvégzésének arányai: 20%-20%-20%-20%-20%, minden csapattagnak egyenlő. 
+
+
 
 
 
