@@ -57,7 +57,7 @@ Mivel a kétfaktoros autentikációt is kötelezővé tettük, a tartalmakat meg
 
 `@if ((AuthorizationService.AuthorizeAsync(User,"TwoFactorEnabled")).Result.Succeeded)`
 
-
+<br/><br/>
 ### Home oldal
 
 Sikeres bejelentkezést követően a főoldal lesz látható. Ezen az oldalon látható a CAFF elemek böngészője. Az egyes CAFF elemeknek megtekinthető a tartalma, a létrehozója és a létrehozási dátuma és ideje. A böngészőben egyértelműen keresni is lehet, cím és létrehozó személy neve (email címe) alapján. A keresés eredményében csak azok a CAFF fájlok kerülnek felsorolásra, amelyek címének vagy/és létrehozójának értéke megegyezik a keresési paraméterekkel. A kereső mezőbe beírt érték alapján case insensitive keresés indul. Üres keresési mezők melletti keresés eredménye mindig az összes CAFF fájl lesz.
@@ -77,7 +77,7 @@ Egy CAFF elem <em>Download</em> gombjára kattintva letölthető a fájl. A fáj
 
 Az egy CAFF elemhez tartozó gombok sötétszürke hátteret kapnak, ha a felhasználó feléjük viszi az egeret, jobb UX céljából.
 
-
+<br/><br/>
 ### Új CAFF fájl feltöltése
 
 Szintén a főoldalon lehetőség van új CAFF elem hozzáadásához. A fájl feltöltésére alkalmas felugró ablak megnyitása az <em>Upload new CAff</em> feliratú gombbal lehetséges. Az ablakban kiválasztható a feltöltendő CAFF fájl (a <em>Choose File</em> gombra kattintva). A felhasználó a saját File Explorer-jében keresheti meg a feltölteni kívánt fájlt. A feltöltést az <em>Upload</em> gombbal lehet véglegesíteni. 
@@ -121,7 +121,7 @@ A feltételt követő tartalom csak akkor kerül megjelenítésre, ha a feltéte
 
 A rendszer a kezdetleges állapotában egy adminisztrátort tartalmaz. Ő a továbbiakban be tud lépni a rendszerbe és az egyes beregisztrált egyszerű felhasználók közül akárhányat szintén adminisztrátorrá tud tenni. Az adminisztrátori jog visszavonható. Az adminisztrátori jog visszavonásával újra egyszerű felhasználó lesz az illető.
 
-
+<br/><br/>
 ## Architektúra
 
 A kliensoldali projektet az MVC (Model View Controller) architektúra alapján építettük fel.
@@ -142,7 +142,7 @@ A kód alapján generált CIFF tábla:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
 
-
+<br/><br/>
 ## Statikus kódelemzés
 
 A Sonar platform segítségével bugok-at és code smell-eket kerestünk és fedeztünk fel a kódunkban, amelyeket hamar javítani is tudtunk. A Sonar-al való statikus kódelemzés eredménye a legtöbb hiba és warning javítása után: 
@@ -160,7 +160,7 @@ A jelzett problémák folyamatos javításának követése:
 
 A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendszer segítségével. A tesztelés eredménye azt mutatta, hogy nincs memory leak a szerver oldali megvalósításunkban.
 
-
+<br/><br/>
 ## Parser wrapper
 
 A szerver kódjának elérésére wrapper osztályokat készítettünk, a szerver oldali kódban található függvényeket a kliensoldalon a [DllImport(dllPath)] attribútummal hivatkozzuk meg.
@@ -170,7 +170,7 @@ A kliensoldali függvény áthív a megfelelő szerver oldali függvényre:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/19_DllMethod.png|dll method image]]
 
-
+<br/><br/>
 ## Logolás
 
 A <em>Controller</em> osztályunk felel a felhasználók által végzett interakciók lereagálásáért és ezek alapján a háttérműveletek (adatbázis műveletek és a parser) meghívásáért. A <em>Controller</em> minden függvényében, egy Logger példány segítségével futás idejű információkat, üzeneteket írunk ki a fejlesztők számára. A logolási folyamat elősegíti a hibák eredetének könnyebb felderítését és így a program futásának esetleges elakadási helyei könnyebben azonosíthatók. Ugyanakkor a helyes futás bizonyítéka is.
@@ -179,7 +179,7 @@ Logger példány a Program.cs osztályban:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/20_Logger.png|logger object image]]
 
-
+<br/><br/>
 ## Befejezés
 
 A projekt megvalósítása során a komplexitásból adódóan számos technológiával és több fejlesztői eszközzel dolgozhattunk. A projekt megvalósítása mellett, megtapasztaltunk és integráltunk több olyan módszertant és technikát, amelyek az alkalmazás biztonságát növelik. A cél nem csak egy működő szoftver készítése volt, hanem az is, hogy biztonságos legyen. A dokumentációban leírtak alapján mondhatjuk, hogy több lépésben is elértük a célunkat. 
