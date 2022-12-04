@@ -1,0 +1,22 @@
+
+# Parser felhasználására írt felhasználói felület
+
+## Bevezetés
+A rendszer felhasználói eléréséhez egy web alapú kliensoldali alkalmazást készítettünk. A kliensoldali projekt az ASP .NET 6-os technológiát használja, ezen belül az oldalon megjelenített képernyőket a Razor Web Pages technológiával valósítottuk meg.
+
+A kliensoldali kód megírásához C# és Html nyelveket használtunk, továbbá SQL-t az adatbázis kezelésére.
+
+A biztonságos szoftver készítése érdekében https kommunikációt alkalmaztunk, az egyszerű felhasználó és az adminisztrátori jogosultságokat szigorúan elválasztjuk és kezeljük, ezen felül a belépéshez is kétfaktoros autentikációt használunk. Cross-Site Request Forgery ellen is védjük a bejelentkezett felhasználóinkat, form-ok küldésekor Anti-Forgery Token-el látjuk el a műveletet. A .caff fájlok feltöltésének lehetőségekor ellenőrizzük a helyes fájl formátumot és a fájl méretének nagyságát is, túl nagy méretű fájlokat nem engedünk a felhasználónak feltölteni.
+
+A szerver oldali komponensünket egy .dll fájl formátumba adjuk ki és ezt a .dll fájlt érjük el és használjuk a kliensoldali projektünkben. A kliensoldalon a felhasználók által feltöltött .caff kiterjesztésű fájlokat feldolgozzuk a .dll-ként bekötött parser-el. 
+
+A feladaton végzett munkát egyenletesen osztottuk fel, sok közös megbeszélést tartottunk és a pair programming technikát alkalmaztuk a hibamentesebb kód írása érdekében.
+
+## A felhasználói felület kinézete
+### Új felhasználó regisztrációja
+Az egyszerű felhasználói jogosultsággal rendelkező felhasználók a regisztrációs oldalon tudnak bejelentkezni a rendszerbe, egy email címet és egy jelszót megadva. A sikeres regisztrációhoz mindkét mező kitöltése kötelező. Ezen felül, a felhasználó biztonsága érdekében, a megadott jelszót meg is kell ismételni és a két jelszó teljes megegyezése esetén lesz csak sikeres a regisztráció. Így csökkentjük a valószínűségét annak, hogy a beregisztrált felhasználónk elírta a jelszavát és regisztráció után nem tudna belépni.
+
+A felhasználók jelszavát biztonságosan, hash kódolva tároljuk az adatbázisban, így az adatbázis adminisztrátora sem férhet hozzá az egyes felhasználók jelszavaihoz. Bejelentkezéskor az elmentett és a beírt jelszavak hash értéke lesz összehasonlítva, ezek egyezése a jelszavak egyezését is jelenti.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/1_Registration.png|Registration Image]]
+
