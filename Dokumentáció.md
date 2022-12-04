@@ -85,7 +85,11 @@ Az egyszerű felhasználóhoz képest az adminisztrátori joggal rendelkező fel
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/11_HomeAsAdmin.png|Home page from admin view image]]
 
+###CAFF törlése
 
+csak az adminisztrátori jogosultsággal rendelkező felhasználók végezhetik. A nem adminisztrátori joggal rendelkező felhasználóknak meg sem jelenik a felületen a törlésre használható gomb.
+
+A törlési művelethez egy biztonsági megerősítő kérdést is megjelenítünk az adminisztrátornak. Így véletlen kattintással nem törlődnek olyan CAFF fájlok, amiket nem szántak tudatosan törlésre. A törlést megerősítő ablakban a törlés engedélyezhető, ekkor végbemegy a tényleges törlés. A törlés megállítható, a <em>Cancel</em> gombra kattintva vagy az ablak bezárásával.
 
 
 
