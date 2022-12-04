@@ -11,10 +11,7 @@ A biztonságos szoftver készítése érdekében https kommunikációt alkalmazt
 A szerver oldali komponensünket egy .dll fájl formátumba adjuk ki és ezt a .dll fájlt érjük el és használjuk a kliensoldali projektünkben. A kliensoldalon a felhasználók által feltöltött .caff kiterjesztésű fájlokat feldolgozzuk a .dll-ként bekötött parser-el. 
 
 A feladaton végzett munkát egyenletesen osztottuk fel, sok közös megbeszélést tartottunk és a pair programming technikát alkalmaztuk a hibamentesebb kód írása érdekében.
-
-
-
-
+<br/><br/>
 
 ## A felhasználói felület kinézete
 ### Új felhasználó regisztrációja
