@@ -72,5 +72,9 @@ Az egy CAFF elemhez tartozó gombok sötétszürke hátteret kapnak, ha a felhas
 
 Szintén a főoldalon lehetőség van új CAFF elem hozzáadásához. A fájl feltöltésére alkalmas felugró ablak megnyitása az <em>Upload new CAff</em> feliratú gombbal lehetséges. Az ablakban kiválasztható a feltöltendő CAFF fájl (a <em>Choose File</em> gombra kattintva). A felhasználó a saját File Explorer-jében keresheti meg a feltölteni kívánt fájlt. A feltöltést az <em>Upload</em> gombbal lehet véglegesíteni. 
 
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/9_UploadWindow.png|upload window image]]
+
+
+
 
 
