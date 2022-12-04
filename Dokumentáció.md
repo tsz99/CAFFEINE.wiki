@@ -74,6 +74,10 @@ Szintén a főoldalon lehetőség van új CAFF elem hozzáadásához. A fájl fe
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/9_UploadWindow.png|upload window image]]
 
+Nem megfelelő kiterjesztésű fájl kiválasztása esetén vagy más hiba előfordulásakor, a felhasználónak jelezzük a feltöltés sikertelenséget
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/10_ErrorAtUpload.png|upload window image]]
+
 
 
 
