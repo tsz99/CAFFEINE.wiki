@@ -114,6 +114,16 @@ A felhasználói felületen megjelenített oldalakat egy-egy Razor Page valósí
 
 Az adatelérést a Repository osztályunk végzi, amely közvetlenül hívja az adatbázisba írás és olvasásnak megfelelő műveleteket. A Repository osztály eredményeivel tud a Controller, üzleti logikának megfelelő réteg, dolgozni.
 
+### Az adatbázis
+
+Az adatbázis cod-first módszerrel generált. Külön táblák definiáltak a felhasználó és jogkörök számára. Ezen felül a CAFF adatok tárolására négy darab adatbázistáblát generálunk: a CAFF elemeknek, a CIFF elemeknek, a Comment és a Tag elemeknek.
+Az adatbázis táblák egy-egy adatmodell leíró osztály alapján jönnek létre.
+
+Példa, a CIFF entitást leíró modell osztályra:
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/14_DatabaseModel.png|database entity model class image]]
+
+
 
 
 
