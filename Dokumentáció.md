@@ -36,4 +36,21 @@ Belépéskor a felhasználónak lehetősége van bejelölni, hogy a rendszer jeg
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/4_Login.png|Login]]
 
+Belépés előtt az alkalmazás tartalma nem elérhető. Ez az üzenet fogadja a felhasználót, ha bejelentkezés vagy még regisztráció előtt a Home menüre kattint. 
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/5_NoContentBeforeLogin.png.png|No Content Shown Before Login Image]]
+
+Az üzenetben megjelölt linkekre kattintva, vagy a navigációs sávban látható Login és Register opciókra kattintva elnavigálhatunk a bejelentkezési, illetve a regisztrációs oldalra.
+
+Azt, hogy az oldalak tartalma megjelenik-e vagy még nem (bejelentkezés előtt), a következő ellenőrző sor elhelyezésével oldjuk meg:
+
+`@if (User.Identity.IsAuthenticated)`
+
+Az ellenőrzést követő definiált tartalmak csak bejelentkezett állapotban lesznek elérhetők (láthatók a felületen). Ezáltal a tartalmak csak a rendszerbe már beregisztrált és sikeresen bejelentkezett felhasználóknak lesznek elérhetők.
+Mivel a kétfaktoros autentikációt is kötelezővé tettük, a tartalmakat megjelenítő kódrészek elé, ezt az ellenőrző feltételt is felvettük:
+`@if ((AuthorizationService.AuthorizeAsync(User,"TwoFactorEnabled")).Result.Succeeded)`
+
+
+
+
 
