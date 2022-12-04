@@ -123,6 +123,9 @@ Példa, a CIFF entitást leíró modell osztályra:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/14_DatabaseModel.png|database entity model class image]]
 
+A kód alapján generált CIFF tábla:
+
+[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/15_DatabaseTable.png|generated database table image]]
 
 
 
