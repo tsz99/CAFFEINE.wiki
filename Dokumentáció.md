@@ -51,6 +51,15 @@ Mivel a kétfaktoros autentikációt is kötelezővé tettük, a tartalmakat meg
 
 `@if ((AuthorizationService.AuthorizeAsync(User,"TwoFactorEnabled")).Result.Succeeded)`
 
+### Home oldal
+
+Sikeres bejelentkezést követően a főoldal lesz látható. Ezen az oldalon látható a CAFF elemek böngészője. Az egyes CAFF elemeknek megtekinthető a tartalma, a létrehozója és a létrehozási dátuma és ideje. A böngészőben egyértelműen keresni is lehet, cím és létrehozó személy neve (email címe) alapján. A keresés eredményében csak azok a CAFF fájlok kerülnek felsorolásra, amelyek címének vagy/és létrehozójának értéke megegyezik a keresési paraméterekkel. A kereső mezőbe beírt érték alapján case insensitive keresés indul. Üres keresési mezők melletti keresés eredménye mindig az összes CAFF fájl lesz.
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/6_Home.png|Home page image]]
+
+
+
+
 
 
 
