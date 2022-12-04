@@ -131,7 +131,12 @@ A kód alapján generált CIFF tábla:
 
 A Sonar platform segítségével bugok-at és code smell-eket kerestünk és fedeztünk fel a kódunkban, amelyeket hamar javítani is tudtunk. A Sonar-al való statikus kódelemzés eredménye a legtöbb hiba és warning javítása után: 
 
-[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/16_SonarReview.png|soanr review image]]
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/16_SonarReview.png|sonar review image]]
+
+
+A jelzett problémák folyamatos javításának követése:
+
+[[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/17_SonarFixes.png|sonar fixes timeline image]]
 
 
 
