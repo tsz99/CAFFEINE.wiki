@@ -107,6 +107,14 @@ A feltételt követő tartalom csak akkor kerül megjelenítésre, ha a feltéte
 
 A rendszer a kezdetleges állapotában egy adminisztrátort tartalmaz. Ő a továbbiakban be tud lépni a rendszerbe és az egyes beregisztrált egyszerű felhasználók közül akárhányat szintén adminisztrátorrá tud tenni. Az adminisztrátori jog visszavonható. Az adminisztrátori jog visszavonásával újra egyszerű felhasználó lesz az illető.
 
+## Architektúra
+
+A kliensoldali projektet az MVC (Model View Controller) architektúra alapján építettük fel.
+A felhasználói felületen megjelenített oldalakat egy-egy Razor Page valósítja meg. Az egyes oldalakhoz tartoznak ViewModel osztályok, amelyek a megjelenítésre kerülő adatok leírását tartalmazzák, lényegében a Model rétegnek feleltethetők meg. A Controller osztály reagál a felhasználók interakciójára a felülettel, meghívva a megfelelő adatbázis műveleteket. Szintén a Controller osztály felelős az egyes logikai műveletek elvégzésére és az adatok begyűjtésére a különböző adatbázis táblákból.
+
+Az adatelérést a Repository osztályunk végzi, amely közvetlenül hívja az adatbázisba írás és olvasásnak megfelelő műveleteket. A Repository osztály eredményeivel tud a Controller, üzleti logikának megfelelő réteg, dolgozni.
+
+
 
 
 
