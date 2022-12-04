@@ -57,7 +57,7 @@ Mivel a kétfaktoros autentikációt is kötelezővé tettük, a tartalmakat meg
 
 `@if ((AuthorizationService.AuthorizeAsync(User,"TwoFactorEnabled")).Result.Succeeded)`
 
-<br/><br/>
+<br/>
 ### Home oldal
 
 Sikeres bejelentkezést követően a főoldal lesz látható. Ezen az oldalon látható a CAFF elemek böngészője. Az egyes CAFF elemeknek megtekinthető a tartalma, a létrehozója és a létrehozási dátuma és ideje. A böngészőben egyértelműen keresni is lehet, cím és létrehozó személy neve (email címe) alapján. A keresés eredményében csak azok a CAFF fájlok kerülnek felsorolásra, amelyek címének vagy/és létrehozójának értéke megegyezik a keresési paraméterekkel. A kereső mezőbe beírt érték alapján case insensitive keresés indul. Üres keresési mezők melletti keresés eredménye mindig az összes CAFF fájl lesz.
@@ -153,14 +153,15 @@ A Sonar platform segítségével bugok-at és code smell-eket kerestünk és fed
 A jelzett problémák folyamatos javításának követése:
 
 [[https://github.com/tsz99/CAFFEINE/blob/master/Pictures%20For%20The%20Documentation/17_SonarFixes.png|sonar fixes timeline image]]
-
 <br/>
+
 ## Szerver oldali kód
 ### Dinamikus tesztelése
 
 A parser szerver oldali kódját dinamikusan teszteltük a Valgrind keretrendszer segítségével. A tesztelés eredménye azt mutatta, hogy nincs memory leak a szerver oldali megvalósításunkban.
 
 <br/>
+
 ### Parser wrapper
 
 A szerver kódjának elérésére wrapper osztályokat készítettünk, a szerver oldali kódban található függvényeket a kliensoldalon a [DllImport(dllPath)] attribútummal hivatkozzuk meg.
